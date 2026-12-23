@@ -3,7 +3,7 @@
 
 package:
   name: r-hmsc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 74ffe55dc809e473371c2dd8c8f797a4562edafa9f58d6bb4c843cda2911a699
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
